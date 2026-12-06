@@ -63,6 +63,8 @@ jobs:
           $CLI core update-index
           $CLI core install arduino:renesas_uno@1.6.0
 
+                    $CLI lib update-index || true
+
           install_one() {
             local trim_lib="$1"
             case "$trim_lib" in
